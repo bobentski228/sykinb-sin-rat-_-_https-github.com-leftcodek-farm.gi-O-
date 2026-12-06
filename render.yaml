@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: steam-idle-farm
+    runtime: docker
+    plan: free
+    envVars:
+      - key: STEAM_USER
+        sync: false
+      - key: STEAM_PASS
+        sync: false
+      - key: REFRESH_TOKEN
+        sync: false
+      - key: FARM_APPS
+        sync: false
+      - key: FARM_NAME
+        sync: false
